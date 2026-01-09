@@ -1,3 +1,50 @@
+# Data
+```
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "corpus": {
+        "type": "string",
+        "description": "URL to the document corpus (may be empty)"
+      },
+      "topics": {
+        "type": "string",
+        "description": "URL to topics file (may be empty)"
+      },
+      "qrels": {
+        "type": "string",
+        "description": "URL to relevance judgments (may be empty)"
+      },
+      "ir_datasets": {
+        "type": "string",
+        "description": "URL to IR-datasets reference (may be empty)"
+      },
+      "trec_webpage": {
+        "type": "string",
+        "description": "Official TREC webpage for the track (may be empty)"
+      },
+      "other": {
+        "type": "object",
+        "description": "Additional track-specific metadata",
+        "additionalProperties": true
+      }
+    },
+    "required": [
+      "corpus",
+      "topics",
+      "qrels",
+      "ir_datasets",
+      "trec_webpage",
+      "other"
+    ],
+    "additionalProperties": false
+  }
+}
+```
+
 # Runs 
 ```
 {
