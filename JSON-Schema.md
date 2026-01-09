@@ -1,4 +1,4 @@
-# Data
+# Datasets
 ```
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -43,6 +43,18 @@
     "additionalProperties": false
   }
 }
+```
+
+# Participants
+```
+```
+
+# Publications
+```
+```
+
+# Results
+```
 ```
 
 # Runs 
