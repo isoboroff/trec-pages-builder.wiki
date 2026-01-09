@@ -1,3 +1,107 @@
+# Runs 
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "track": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "runid": {
+            "type": "string",
+            "description": "Unique run identifier"
+          },
+          "pid": {
+            "type": "string",
+            "description": "Participant or system identifier"
+          },
+          "track": {
+            "type": "string",
+            "description": "Track name"
+          },
+          "type": {
+            "type": "string",
+            "description": "Run type (e.g., automatic)"
+          },
+          "fields": {
+            "type": "string",
+            "description": "Number of fields used (stored as string)"
+          },
+          "task": {
+            "type": ["string", "null"],
+            "description": "Task identifier, if applicable"
+          },
+          "date": {
+            "type": "string",
+            "description": "Submission date (MM/DD/YYYY format)"
+          },
+          "judge": {
+            "type": "string",
+            "description": "Judge or judging level"
+          },
+          "description": {
+            "type": ["string", "null"],
+            "description": "Optional run description"
+          },
+          "md5": {
+            "type": ["string", "null"],
+            "description": "MD5 checksum of the run file"
+          },
+          "trec": {
+            "type": "string",
+            "description": "TREC edition identifier"
+          },
+          "year": {
+            "type": "integer",
+            "description": "Year of the TREC run"
+          },
+          "input_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "URL to input results file"
+          },
+          "summary_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "URL to summary results file"
+          },
+          "appendix_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "URL to appendix PDF"
+          },
+          "other": {
+            "type": ["string", "null"],
+            "description": "Additional metadata"
+          }
+        },
+        "required": [
+          "runid",
+          "pid",
+          "track",
+          "type",
+          "fields",
+          "task",
+          "date",
+          "judge",
+          "description",
+          "md5",
+          "trec",
+          "year",
+          "input_url",
+          "summary_url",
+          "appendix_url",
+          "other"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["track"],
+  "additionalProperties": false
+}
+
 # Tracks
 
 ```
