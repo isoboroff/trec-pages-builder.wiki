@@ -5,18 +5,18 @@
   "type": "object",
   "additionalProperties": {
     "type": "object",
-    "description": "A track or section containing papers",
+    "description": "A track containing papers",
     "additionalProperties": {
       "type": "object",
-      "description": "Paper entry identified by a unique key (e.g., DBLP ID)",
+      "description": "Paper entry identified by a unique BibTeX key (e.g., DBLP ID)",
       "properties": {
         "pid": {
           "type": "string",
-          "description": "Participant, organization, or section identifier"
+          "description": "Participant identifier"
         },
         "abstract": {
           "type": "string",
-          "description": "Abstract or summary text"
+          "description": "Abstract text"
         }
       },
       "required": [
