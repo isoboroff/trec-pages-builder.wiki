@@ -13,7 +13,7 @@
       },
       "tasks": {
         "type": "string",
-        "description": "Task description (may be empty)"
+        "description": "Task description"
       },
       "webpage": {
         "type": "string",
