@@ -1,3 +1,34 @@
+# Abstracts
+```
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "description": "A track or section containing papers",
+    "additionalProperties": {
+      "type": "object",
+      "description": "Paper entry identified by a unique key (e.g., DBLP ID)",
+      "properties": {
+        "pid": {
+          "type": "string",
+          "description": "Participant, organization, or section identifier"
+        },
+        "abstract": {
+          "type": "string",
+          "description": "Abstract or summary text"
+        }
+      },
+      "required": [
+        "pid",
+        "abstract"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
+```
+
 # Datasets
 ```
 {
