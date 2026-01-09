@@ -8,23 +8,23 @@
     "properties": {
       "corpus": {
         "type": "string",
-        "description": "URL to the document corpus (may be empty)"
+        "description": "URL to the document corpus"
       },
       "topics": {
         "type": "string",
-        "description": "URL to topics file (may be empty)"
+        "description": "URL to topics file"
       },
       "qrels": {
         "type": "string",
-        "description": "URL to relevance judgments (may be empty)"
+        "description": "URL to relevance judgments"
       },
       "ir_datasets": {
         "type": "string",
-        "description": "URL to IR-datasets reference (may be empty)"
+        "description": "URL to IR-datasets reference"
       },
       "trec_webpage": {
         "type": "string",
-        "description": "Official TREC webpage for the track (may be empty)"
+        "description": "Official TREC webpage for the track"
       },
       "other": {
         "type": "object",
